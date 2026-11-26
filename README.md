@@ -46,7 +46,7 @@ earlier outputs exist.
 * Random seeds are fixed (Section 0; mammography ensemble seeds 42, 43, 44; fusion and backbone comparison seed 42).
 * Decision thresholds, fusion weights and model choices are fixed on the **validation** set only; each test set is evaluated once.
 * The trained model weights (DenseNet-121 checkpoints, about 31 MB each) and the patient-level split files are available at:
-  **[add the Google Drive / Zenodo link here]**.
+  **https://doi.org/10.5281/zenodo.24570092** (Zenodo; unzip so that the folder `Splits` is at Google Drive `MyDrive/Splits`, then run Sections 7–11 of `BC_pipeline.ipynb`)
   With these files, Sections 7–11 reproduce the reported test results exactly without retraining.
   Retraining from scratch on a different GPU or library version may give slightly different numbers, because some GPU
   operations are not bit-exact.
